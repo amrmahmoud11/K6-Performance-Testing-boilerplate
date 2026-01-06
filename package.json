@@ -1,0 +1,20 @@
+{
+  "name": "k6-performance-testing-boilerplate",
+  "version": "1.0.0",
+  "description": "A simple K6 performance testing boilerplate project",
+  "main": "index.js",
+  "scripts": {
+    "test:smoke": "k6 run --out json=results/smoke-test.json src/tests/basic-test.js",
+    "test:load": "k6 run --out json=results/load-test.json src/tests/api-test.js",
+    "test:stress": "k6 run --out json=results/stress-test.json src/tests/api-test.js",
+    "test:all": "k6 run --out json=results/basic-test.json src/tests/basic-test.js && k6 run --out json=results/api-test.json src/tests/api-test.js"
+  },
+  "keywords": [
+    "k6",
+    "performance",
+    "testing",
+    "load testing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
